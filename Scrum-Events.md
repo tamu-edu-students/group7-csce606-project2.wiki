@@ -4,7 +4,7 @@
 <hr>
 <h2>Sprint 1 Events</h2>
 <h3>Sprint 1 Planning</h3>
-<p><strong>Date:</strong> Thursday, October 17, 2025<br>
+<p><strong>Date:</strong> Thursday, October 06, 2025<br>
 <strong>Time:</strong> 7:29 PM - 8:06 PM CDT<br>
 <strong>Duration:</strong> 37 minutes<br>
 <strong>Location:</strong> Slack Huddle (#all-fall-2025-csce-606-project-2-group-7)<br>
@@ -63,6 +63,109 @@ BB-4 | Search and Filter Posts | As a user, I want to search posts by category (
 CI-1 | Automated Test Pipeline | As a developer, I want automated RSpec and Cucumber tests to run on each commit so that I catch regressions early and maintain code quality. | 1 | Saswat | None | Critical
 CD-1 | Auto Deploy to Heroku | As a developer, I want to automatically deploy to Heroku after successful tests so that production stays up to date without manual intervention. | 1 | Saswat | CI-1 | Critical
 
+<h2>Sprint 2 Events</h2>
+<h3>Sprint 2 Planning</h3>
+<p><strong>Date:</strong> Thursday, October 23, 2025<br>
+<strong>Time:</strong> 7:00 PM – 7:52 PM CDT<br>
+<strong>Duration:</strong> 52 minutes<br>
+<strong>Location:</strong> Slack Huddle (#all-fall-2025-csce-606-project-2-group-7)<br>
+<strong>Attendees:</strong> Saswat, Sean Ge, Tasnia Jamal, Kate Brown<br>
+<strong>Facilitator:</strong> Saswat<br>
+<strong>Note Taker:</strong> Tasnia Jamal</p>
+
+<h4>Pre-Planning Context</h4>
+<p>Following the successful delivery of the Sprint 1 foundation (authentication, profiles, and bulletin board), the team convened for Sprint 2 planning with a clear goal: implement the complete collaboration workflow. The Product Owner had refined the backlog during the prior week, ensuring that CRUD stories for Projects and Teaching Offers, Application Management, Notifications, and Email Confirmations were fully defined with acceptance criteria and dependencies mapped. Technical spikes from Sprint 1 informed estimates for this sprint’s database modeling and authorization logic.</p>
+
+<h4>Sprint Goal Development</h4>
+<p><strong>“Implement project and teaching offer CRUD operations, application management, notifications system, and email confirmations to enable full collaboration workflows.”</strong></p>
+<p>The team reached this goal collaboratively after identifying that completing the user collaboration cycle—from creating opportunities to managing applications and receiving feedback—would mark the platform’s transition from a static listing site to an interactive community.</p>
+
+<h4>Backlog Review and Selection Process</h4>
+<p>The team reviewed all remaining Product Backlog Items, focusing on those delivering the end-to-end workflow. Items were grouped into five themes: Projects CRUD, Teaching Offers CRUD, Application Management, Notifications, and Email Confirmations. Planning Poker was used for estimation. The team had gained velocity confidence from Sprint 1 and committed to 59 story points, an increase of 25 points over the previous sprint due to reduced setup overhead and greater codebase familiarity.</p>
+
+<h4>Capacity Planning</h4>
+<p>All developers remained available for approximately 15–20 hours per week. Based on the previous velocity and improved coordination, the team targeted a two-week Sprint ending November 04, 2025, with a focus on feature completion before integration testing and bug stabilization.</p>
+
+<h3>Daily Scrums</h3>
+<ul>
+<li>✅ Held daily at 7:30 PM CDT via Slack Huddle</li>
+<li>✅ Each meeting limited to 15 minutes for status updates and blocker discussion</li>
+<li>✅ Occasional extended sessions (30–45 min) for pair programming or debugging</li>
+<li>✅ Tasnia or Saswat updated GitHub Project board immediately after each meeting</li>
+</ul>
+<p><strong>Common Themes During Daily Scrums:</strong></p>
+<ol>
+<li><strong>Progress Transparency:</strong> Team members shared daily progress on CRUD features and testing status to maintain sprint focus.</li>
+<li><strong>Collaborative Debugging:</strong> Mid-sprint sessions focused on fixing controller logic for delete operations and notification badge updates.</li>
+<li><strong>Continuous Integration:</strong> All code merged through PR review workflow with passing CI/CD tests before deployment to Heroku production.</li>
+</ol>
+
+<h3>Sprint Review</h3>
+<p><strong>Date:</strong> Thursday, November 01, 2025<br>
+<strong>Duration:</strong> 35 minutes<br>
+<strong>Attendees:</strong> Team 7 members + Instructor (stakeholder)</p>
+<p>The team demonstrated all completed features live on the production site:</p>
+<ul>
+<li>Projects and Teaching Offers creation, editing, and deletion flows</li>
+<li>Application submission and accept/reject management interface</li>
+<li>Real-time notification updates and read/unread tracking</li>
+<li>Email confirmation process for new users via SendGrid</li>
+</ul>
+<p><strong>Stakeholder Feedback:</strong></p>
+<ul>
+<li>Instructor commended the team’s consistent velocity and end-to-end feature integration.</li>
+<li>Suggested adding minor UI improvements to the notification panel and confirmation messages.</li>
+<li>Requested test coverage summary and evidence of definition-of-done compliance for final report.</li>
+</ul>
+<p>Product Backlog was updated to include minor UI enhancements and possible future features (“messaging system,” “session scheduling”).</p>
+
+<h3>Sprint Retrospective</h3>
+<p><strong>Date:</strong> Friday, November 04, 2025<br>
+<strong>Duration:</strong> 28 minutes<br>
+<strong>Location:</strong> Slack Huddle (#all-fall-2025-csce-606-project-2-group-7)</p>
+<h4>What Went Well</h4>
+<ul>
+<li>Team delivered 100% of committed stories (59 points) within sprint duration.</li>
+<li>Pair programming and clear Git branching policy minimized merge conflicts.</li>
+<li>Test coverage exceeded 90%, meeting Definition of Done criteria.</li>
+<li>Real-time notification feature improved user engagement and team morale.</li>
+</ul>
+
+<h4>What Didn’t Go Well</h4>
+<ul>
+<li>Some CRUD delete actions initially failed due to missing authorization checks.</li>
+<li>Integration tests were delayed until late in the sprint, causing last-minute bug fixes.</li>
+<li>Team struggled to sync time zones for late-night standups during midterms week.</li>
+</ul>
+
+<h4>Action Items for Next Sprint / Future Work</h4>
+<ul>
+<li>Shift integration testing earlier in the sprint cycle.</li>
+<li>Introduce automated UI tests using Capybara for key user flows.</li>
+<li>Document API endpoints for potential frontend integration.</li>
+</ul>
+
+<h3>Scrum Events Compliance</h3>
+<ul>
+<li>✅ All four Scrum Events (Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective) conducted and documented.</li>
+<li>✅ Meetings held within recommended time boxes per Scrum Guide (2020).</li>
+<li>✅ Sprint Goal achieved and fully demonstrable in production.</li>
+<li>✅ Definition of Done criteria met for all backlog items.</li>
+</ul>
+
+<hr>
+<h3>Evidence of Events</h3>
+<ol>
+<li><strong>Slack Huddle Recordings:</strong> 9 recorded sessions with AI-generated summaries.</li>
+<li><strong>GitHub Commits and Pull Requests:</strong> Correlate directly with daily scrum progress updates.</li>
+<li><strong>GitHub Projects Board:</strong> Updated daily to reflect task movement and status.</li>
+<li><strong>Heroku Deployments:</strong> Multiple incremental deployments throughout the sprint.</li>
+<li><strong>Instructor Review Notes:</strong> Feedback recorded during Sprint Review meeting.</li>
+</ol>
+
+<p><strong>Last Updated:</strong> November 4, 2025<br>
+<strong>Maintained By:</strong> Team 7 – SkillConnect Development Team<br>
+<strong>Status:</strong> Project Complete – All Scrum Events Successfully Conducted</p>
 
 <h3>Scrum Events Compliance</h3>
 <p>All Scrum Events met the objectives defined in The 2020 Scrum Guide:</p>
@@ -95,6 +198,7 @@ CD-1 | Auto Deploy to Heroku | As a developer, I want to automatically deploy to
 <li>✅ Identified improvements and added to next Sprint</li>
 </ul>
 <hr>
+
 <h2>Evidence of Events</h2>
 <p>All Scrum Events are evidenced by:</p>
 <ol>
