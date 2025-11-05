@@ -4,4 +4,11 @@
 A web app where users can offer to teach skills one-on-one, learn from others, and find collaborators for personal or academic projects based on shared skills and interests. 
 
 ## Features:
-User Authentication & Profiles a. User registration and login (Devise). b. Editable profile with: i. Bio, location, and profile picture (ActiveStorage). ii. Skills they can teach and want to learn. iii. Ratings, badges, and points. c. Dashboard summarizing: i. Teaching offers, sessions, messages, XP, and badges.
+1. User Authentication & Profiles
+   a. User registration and login (Devise).
+   b. Editable profile with:
+      i. Bio, location, and profile picture (ActiveStorage).
+      ii. Skills they can teach and want to learn.
+      iii. Ratings, badges, and points.
+   c. Dashboard summarizing:
+      i. Teaching offers, sessions, messages, XP, and badges.
