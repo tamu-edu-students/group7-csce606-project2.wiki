@@ -4,7 +4,7 @@
 A web app where users can offer to teach skills one-on-one, learn from others, and find collaborators for personal or academic projects based on shared skills and interests. 
 
 ## Features:
-1. User Authentication & Profiles
+1. __________User Authentication & Profiles_________
    a. User registration and login (Devise).
    b. Editable profile with:
       i. Bio, location, and profile picture (ActiveStorage).
