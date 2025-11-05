@@ -2,7 +2,7 @@
 <h2>Product Goal</h2>
 <p><strong>Create a user-friendly web platform that connects learners with teachers for 1-on-1 skill sharing and enables students to find project collaborators based on complementary skills, fostering a vibrant community of peer learning and collaboration.</strong></p>
 <h3>Target State</h3>
-<p>By the end of the project, SkillConnect will:</p>
+<p>By the end of the project, Bulletin will:</p>
 <ul>
 <li>Enable users to create profiles showcasing their teachable skills and learning interests</li>
 <li>Allow teachers to post teaching offers and manage incoming session requests</li>
@@ -95,4 +95,4 @@ BB-1 | As a guest user, I want to view all bulletin posts so that I can explore 
 </ul>
 <hr>
 <p><strong>Last Updated:</strong> 11/04/2025<br>
-<strong>Maintained By:</strong> Team 7 - SkillConnect Development Team</p></body></html>
+<strong>Maintained By:</strong> Team 7 - Bulletin Development Team</p></body></html>
