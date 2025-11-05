@@ -8,7 +8,7 @@
 <strong>Time:</strong> 7:29 PM - 8:06 PM CDT<br>
 <strong>Duration:</strong> 37 minutes<br>
 <strong>Location:</strong> Slack Huddle (#all-fall-2025-csce-606-project-2-group-7)<br>
-<strong>Attendees:</strong> Saswat, Sean Ge, Tasnia Jamal<br>
+<strong>Attendees:</strong> Saswat, Sean Ge, Tasnia Jamal, Kate Brown<br>
 <strong>Facilitator:</strong> Saswat<br>
 <strong>Note Taker:</strong> Tasnia Jamal</p>
 <h4>Pre-Planning Context</h4>
@@ -42,7 +42,7 @@
 <li><strong>Saswat:</strong> Available for approximately 15-20 hours of development work</li>
 <li><strong>Sean Ge:</strong> Available for approximately 15-20 hours of development work</li>
 <li><strong>Tasnia Jamal:</strong> Available for approximately 15-20 hours of development work</li>
-<li><strong>Kate Brown:</strong> Would join for specific features, approximately 10-15 hours available</li>
+<li><strong>Kate Brown:</strong> Would join for specific features, approximately 15-20 hours available</li>
 </ul>
 <p>Considering exam schedules, other coursework, and personal commitments, the team determined they had approximately 55-70 hours of total development capacity for the two-week sprint. With a rough planning estimate of 1 story point representing 1.5-2 hours of work, the team felt comfortable committing to 34 story points.</p>
 <h4>Product Backlog Items Selected</h4>
