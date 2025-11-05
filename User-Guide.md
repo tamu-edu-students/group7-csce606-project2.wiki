@@ -1,4 +1,4 @@
-## High Level User Flow
+## User Flow
 * Sign up and set profile  
 > 1. User registers -> fills out a profile and lists skills they can teach.
 > 2. Lands on Dashboard showing available actions: Teaching Offer, Projects, Apply, Bulletin and Profile.
