@@ -1,5 +1,5 @@
 # A 1-on-1 Learning and Project Collaboration Platform
-
+Our website: https://www.bulletinapp.tech/
 ## Purpose:
 A web app where users can offer to teach skills one-on-one, learn from others, and find collaborators for personal or academic projects based on shared skills and interests. 
 
