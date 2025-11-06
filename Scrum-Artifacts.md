@@ -212,7 +212,7 @@ Stretch | Optimization | Categories, Analytics; coverage ≥ 85%; full docs upda
 </html>
 <hr> 
 
-![Burn Up Chart](https://imgur.com/AESrUV2)
+![Burn Up Chart](https://imgur.com/AESrUV2.png)
 
 <hr> 
 <h2>Product Backlog Items</h2>
@@ -298,5 +298,5 @@ BB-1 | As a guest user, I want to view all bulletin posts so that I can explore 
 <li>Large items (&gt;8 points) should be broken down into smaller stories</li>
 </ul>
 <hr>
-<p><strong>Last Updated:</strong> 11/04/2025<br>
+<p><strong>Last Updated:</strong> 11/05/2025<br>
 <strong>Maintained By:</strong> Team 7 - Bulletin Development Team</p></body></html>
