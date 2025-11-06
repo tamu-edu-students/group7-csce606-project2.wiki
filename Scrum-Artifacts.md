@@ -210,9 +210,11 @@ Increment | Focus Area | Definition of Done Highlights
 Stretch | Optimization | Categories, Analytics; coverage ≥ 85%; full docs updated
 </body>
 </html>
-<hr>
-![Burn Up Chart](https://i.imgur.com/AESrUV2.png)
-<hr>
+<hr> 
+
+![Burn Up Chart](https://imgur.com/AESrUV2)
+
+<hr> 
 <h2>Product Backlog Items</h2>
 <p>The following items are ordered by priority (highest priority first). Story points follow Fibonacci sequence (1, 2, 3, 5, 8, 13).</p>
 <h3>Sprint 1 Items</h3>
